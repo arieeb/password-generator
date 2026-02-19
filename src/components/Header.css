@@ -1,0 +1,30 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 25px;
+  background-color: #0f172a; /* dark background */
+  color: white;
+}
+
+.shield {
+  font-size: 60px; /* big shield */
+  color: #22c55e; /* green accent */
+  transition: transform 0.3s ease;
+}
+
+.shield:hover {
+  transform: scale(1.1);
+}
+
+.text h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.text p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #94a3b8;
+}
